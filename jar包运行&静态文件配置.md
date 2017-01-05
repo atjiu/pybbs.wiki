@@ -30,3 +30,16 @@ server {
 }
 ```
 
+## 后台运行及日志查看
+
+```
+nohup java -jar pybbs-2.4.jar &
+```
+
+日志会默认存储在当前目录的nohup.out文件里，使用
+
+```
+tail -200f nohup.out
+```
+
+即可查看
