@@ -10,14 +10,14 @@
 - url: 连接数据库的url地址
 - username: 连接数据库的用户名
 - password: 连接数据库的密码
-- showSql: 日志里是否打印sql记录
+- showSql: 日志里是否打印sql记录，值为 true/false
 - name: 站点名称
 - intro: 站点的欢迎语
 - baseUrl: 站点的域名（注意，域名最后要加上/）
 - staticUrl: 站点部署静态资源的域名（注意，域名最后要加上/）
 - pageSize: 列表分布的每页条数
 - uploadPath: 上传文件的路径
-- editor: 站点使用的编辑器
+- editor: 站点使用的编辑器，值为 markdown/wangeditor
 
 上面提到配置项的默认值参即为项目里的application.yml里的配置项的值，[代码部分](https://github.com/tomoya92/pybbs/blob/master/src/main/java/cn/tomoya/PybbsApplication.java#L124)
 
